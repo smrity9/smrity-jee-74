@@ -1,0 +1,51 @@
+*{
+
+    margin: 0px;
+    padding: 0px;
+}
+
+
+
+p {
+    color: red;
+}
+
+
+#div_1 {
+    width: 100%;
+    height: 33vh;
+    background-color: green;
+    display: flex;
+    flex-direction: row;
+}
+
+#div_1 > div {
+    flex:1;
+    height: 100%;
+}
+
+#div_1_1 {
+    background-color: yellow;
+}
+
+#div_1_2 {
+    background-color: aqua;
+}
+
+#div_1_3 {
+    background-color: rgb(137, 203, 49);
+}
+
+#div_2 {
+    width: 100%;
+    height: 34vh;
+    background-color: rgb(106, 0, 255);
+
+}
+
+#div_3 {
+    width: 100%;
+    height: 33vh;
+    background-color: rgb(128, 0, 100);
+
+}
