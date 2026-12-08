@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+#sidebar{
+    background-color: rgb(224, 154, 154);
+    width: 10%;
+    height: 100vh;
+    float: left;
+    
+}
+#content{
+    width: 90%;
+    height: 100vh;
+    float: right;
+}
+
+#sidebar a{
+    text-decoration: none;
+
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 20px 10px;
+}
