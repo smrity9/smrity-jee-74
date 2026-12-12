@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Document</title>
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <header class="bg-white border-bottom py-2">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <!-- Brand Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="images/saclifestyle-gw.svg" alt="S.A.C Logo" class="border rounded-circle border-warning logo-img">
+            </a>
+
+            <!-- Search Bar -->
+            <div class="search-box d-flex flex-grow-1 mx-lg-4">
+                <input type="text" class="form-control border-0 shadow-none" placeholder="Search for products...">
+                <select class="form-select border-0 border-start rounded-0 shadow-none w-auto text-muted">
+                    <option selected>SELECT CATEGORY</option>
+                    <option>Makeup</option>
+                    <option>Skin Care</option>
+                    <option>Hair Care</option>
+                    <option>Body Care</option>
+                </select>
+                <button class="btn search-btn px-3" type="button"><i class="bi bi-search text-white"></i></button>
+            </div>
+
+            <!-- Right Links Only -->
+            <div class="d-flex align-items-center gap-4">
+                <a href="#footer" class="top-text-link">CONTACT US</a>
+                <a href="#footer" class="top-text-link">STORE LOCATION</a>
+            </div>
+        </div>
+    </header>
+
+   
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top dark-sticky-nav py-2 shadow-sm">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-between" id="mainMenu">
+                <!-- 4 Clickable Category Dropdowns -->
+                <div class="accordion-box">
+                    <details class="custom-accordion">
+                        <summary>MAKEUP <i class="bi bi-chevron-down small"></i></summary>
+                        <ul class="accordion-items">
+                            <li><a href="#products">Face Makeup</a></li>
+                            <li><a href="#products">Lipstick & Lip Tint</a></li>
+                            <li><a href="#products">Eye Makeup</a></li>
+                            <li><a href="#products">Makeup Brushes</a></li>
+                        </ul>
+                    </details>
+
+                    <details class="custom-accordion">
+                        <summary>SKIN CARE <i class="bi bi-chevron-down small"></i></summary>
+                        <ul class="accordion-items">
+                            <li><a href="#products">Face Wash & Cleanser</a></li>
+                            <li><a href="#products">Serum & Essence</a></li>
+                            <li><a href="#products">Moisturizer & Cream</a></li>
+                            <li><a href="#products">Sunscreen</a></li>
+                        </ul>
+                    </details>
+
+                    <details class="custom-accordion">
+                        <summary>HAIR CARE <i class="bi bi-chevron-down small"></i></summary>
+                        <ul class="accordion-items">
+                            <li><a href="#products">Shampoo & Conditioner</a></li>
+                            <li><a href="#products">Hair Oil & Serum</a></li>
+                            <li><a href="#products">Hair Mask</a></li>
+                        </ul>
+                    </details>
+
+                    <details class="custom-accordion">
+                        <summary>BODY CARE <i class="bi bi-chevron-down small"></i></summary>
+                        <ul class="accordion-items">
+                            <li><a href="#products">Body Lotion & Butter</a></li>
+                            <li><a href="#products">Body Scrub & Wash</a></li>
+                            <li><a href="#products">Floral Body Mist</a></li>
+                        </ul>
+                    </details>
+                </div>
+
+                <!-- Colorful Brand Pill Buttons -->
+                <div class="d-flex flex-wrap gap-2 mt-2 mt-lg-0">
+                    <a href="#products" class="btn btn-pill pill-grey">POZO BEAUTY</a>
+                    <a href="#products" class="btn btn-pill pill-yellow">COZMI LAB</a>
+                    <a href="#products" class="btn btn-pill pill-blue">BROW ARCHER</a>
+                    <a href="#products" class="btn btn-pill pill-pink">SHOP</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+            
+
+
+
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/mixed-products-2048x539.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="images/free-delivery.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="images/matte-envy-1-2048x539.jpg" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+
+    <!-- main Content -->
+    <div class="container my-3 ">
+
+        <!-- card start  -->
+        <div class="d-flex justify-content-around p-5" style="background-color: beige;">
+            <div class="row">
+                <div class="col-md-4 ">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/claudette-lipstick-swatch-second-batch-10.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Claudette Long Wear & Waterproof Matte Lipstick</h5>
+                            
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/img2.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">POZO Beauty Air Brushed Foundation</h5>
+                           
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/img3.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Castor Oil for Hair Growth & Repair</h5>
+                            
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/2.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Castor Oil for Hair Growth & Repair</h5>
+                            
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/431024736_390762877002438_7639020151974063575_n.jpg" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">POZO Beauty Cake Blush</h5>
+                            
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/backup-7.png" class="card-img-top" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title">Baby Pink Serum</h5>
+                            
+                            <a href="#" class="btn btn-primary">Add to Cart</a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+        </div>
+
+   
+    <div class="row align-items-center my-5">
+    <div class="col-md-4 text-center mb-3 mb-md-0">
+        <img src="images/12-12-campaign-6.webp" alt="S.A.C Lifestyle" class="w-75 rounded shadow-sm">
+    </div>
+    <div class="col-md-8">
+        <h5 class="fw-bold mb-3">Why Shop With S.A.C Lifestyle?</h5>
+        <div class="accordion" id="accordionExample">
+            
+            <!-- Item 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        100% Authentic & Original Products
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>We guarantee genuine quality.</strong> All our makeup, skincare, hair care, and body care items are sourced directly from authorized brands like POZO Beauty, Cozmi Lab, and Brow Archer.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Fast Nationwide Home Delivery
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Quick and reliable shipping.</strong> Enjoy 24–48 hour delivery inside Dhaka and fast cash-on-delivery service across all districts in Bangladesh.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Easy Return & Exchange Policy
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Shop with complete confidence.</strong> You can inspect your parcel in front of the delivery rider and request a hassle-free exchange or return for any damaged or wrong item.
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Item 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Dedicated Customer Support
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                    data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Always here to help.</strong> Reach out to our support team anytime via our hotline (+880 960 900 6226) or official social media pages for skincare advice and order updates.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58419.69487398906!2d90.31569823491414!3d23.77478964356317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b5582eeba9%3A0x28b8d9b88e7e45b7!2sS.A%20Corporation%20Dhanmondi!5e0!3m2!1sen!2sbd!4v1797015124340!5m2!1sen!2sbd" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+
+
+    <div class="container">
+
+        <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
+            <div class="col mb-3"> <a href="/"
+                    class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none"
+                    aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+                        <use xlink:href="#bootstrap"></use>
+                    </svg> </a>
+                <p class="text-body-secondary">© 2026</p>
+            </div>
+            <div class="col mb-3"></div>
+            <div class="col mb-3">
+                <h5>Section</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                </ul>
+            </div>
+            <div class="col mb-3">
+                <h5>Section</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                </ul>
+            </div>
+            <div class="col mb-3">
+                <h5>Section</h5>
+                <ul class="nav flex-column">
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                </ul>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+
+
+
+</body>
+
+</html>
