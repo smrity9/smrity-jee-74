@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.logo-img {
+   width: 55px;
+    height: 52px;
+    background-color: #000000;
+    padding: 3px;
+}
+.search-box {
+    border: 1px solid #dee2e6;
+    border-radius: 50px;
+    overflow: hidden;
+    max-width: 600px;
+    background-color: #fff;
+}
+
+.search-box .form-control,
+.search-box .form-select {
+    font-size: 0.9rem;
+}
+
+.search-btn {
+    background-color: #212529;
+    border-radius: 0;
+    transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #d63384;
+}
+
+/* Top Right Links */
+.top-text-link {
+    text-decoration: none;
+    color: #212529;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+}
+
+.top-text-link:hover {
+    color: #d63384;
+}
+
+/* Dark Sticky Navbar */
+.dark-sticky-nav {
+    background-color: #1c1f23;
+}
+
+/* Category Dropdown Buttons */
+.category-btn {
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 8px 14px !important;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.category-btn:hover,
+.category-btn:focus {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Dropdown Menu Items */
+.dropdown-menu {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 0;
+    margin-top: 8px !important;
+}
+
+.dropdown-item {
+    font-size: 0.9rem;
+    padding: 8px 18px;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #d63384;
+    padding-left: 22px;
+}
+
+/* Colorful Brand Pill Buttons */
+.btn-pill {
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 6px 16px;
+    letter-spacing: 0.5px;
+    border: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-pill:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.pill-grey {
+    background-color: #6c757d;
+    color: #ffffff;
+}
+
+.pill-yellow {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.pill-blue {
+    background-color: #0dcaf0;
+    color: #212529;
+}
+
+.pill-pink {
+    background-color: #d63384;
+    color: #ffffff;
+}
+/* Hero Banner Image */
+.hero-banner-img {
+    max-height: 480px;
+    object-fit: cover;
+}
+
+/* Product Section Background */
+.product-section {
+    background-color: #e0f5be;
+}
+
+.section-title {
+    color: #1c1f23;
+    letter-spacing: 1px;
+}
+
+/* Product Card Styling */
+.product-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #ffffff;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+.product-img {
+    height: 240px;
+    object-fit: cover;
+}
+
+.product-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #212529;
+    line-height: 1.4;
+}
+
+/* Add to Cart Button */
+.btn-cart {
+    background-color: #1c1f23;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    padding: 8px 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-cart:hover {
+    background-color: #d63384;
+    color: #ffffff;
+}
+
+/* Accordion Styling */
+.accordion-button:not(.collapsed) {
+    background-color: #fce8f3;
+    color: #d63384;
+    font-weight: 600;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(214, 51, 132, 0.25);
+}
+.contact-section {
+    background-image: linear-gradient(to right, rgb(242, 212, 236), rgb(247, 211, 239));
+}
+
+.contact-box {
+    border: 2px solid #d63384;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.brand-heading {
+    color: #1c1f23;
+    font-size: 1.8rem;
+}
+
+.contact-icon {
+    color: #d63384;
+    font-size: 1.1rem;
+}
+
+.contact-link {
+    color: #212529;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.contact-link:hover {
+    color: #d63384;
+}
+
+.btn-submit {
+    background-color: #d63384;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #b02a6b;
+    color: #ffffff;
+}
+
+
+.footer-section {
+    background-color: #f8f9fa;
+}
+
+.footer-heading {
+    color: #1c1f23;
+    font-size: 1.1rem;
+}
+
+.footer-link {
+    color: #6c757d;
+    font-size: 0.9rem;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-link:hover {
+    color: #d63384;
+    padding-left: 4px;
+}
