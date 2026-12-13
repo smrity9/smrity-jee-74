@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label>Number 1</label>
+    <input type="text" name="" id="number1"><br>
+    <label>Number 2</label>
+    <input type="text" name="" id="number2"><br><br>
+
+    <button onclick="doSum()">+</button>
+    <button onclick="doSub()">-</button>
+    <button onclick="doDiv()">/</button>
+    <button onclick="doMul()">x</button>
+    <button onclick="doPer()">%</button>
+    <button onclick="doPow()">^</button>
+    <button onclick="doSqrt()">&radic;x</button>
+    
+    <br>
+    <label>Result:</label>
+    <span id="result">0</span>
+
+    <script>
+       function doSum(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = n1+n2;
+
+        document.getElementById('result').innerHTML = result;
+       }
+       function doSub(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = n1-n2;
+
+        document.getElementById('result').innerHTML = result;
+       }
+       function doDiv(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = n1/n2;
+
+        document.getElementById('result').innerHTML = result;
+       }
+       function doMul(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = n1*n2;
+
+        document.getElementById('result').innerHTML = result;
+       }
+       function doPer(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = n1*(n2/100);
+
+        document.getElementById('result').innerHTML = result;
+       }
+       
+        function doPow(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = Math.pow(n1,n2);
+
+        document.getElementById('result').innerHTML = result;
+       }
+        function doSqrt(){
+        let n1 = Number(document.getElementById('number1').value);
+        let n2 = Number(document.getElementById('number2').value);
+        let result = Math.sqrt(n1);
+
+        document.getElementById('result').innerHTML = result;
+       }
+       
+    </script>
+
+
+</body>
+</html>
