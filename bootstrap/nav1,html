@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+<div id="header">
+    <nav>
+        <div id="logo">
+            <img src="images/logo.avif" alt="logo">
+        </div>
+        
+        <div id="menu">
+            <ul>
+                <li><a href="home.html" target="ifr">Home</a></li>
+                <li><a href="#">Vison</a></li>
+                <li><a href="#">About US</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="contact.html" target="ifr">Contact US</a></li>
+            </ul>
+
+        </div>
+        
+
+    </nav>
+</div>
+
+<div id="content">
+
+    <iframe src="home.html" frameborder="0" name="ifr"></iframe>
+
+</div>
+<div id="footer">
+
+</div>
+
+
+
+</body>
+</html>

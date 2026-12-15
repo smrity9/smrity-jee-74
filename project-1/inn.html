@@ -20,7 +20,7 @@
 
     <header class="bg-white border-bottom py-2">
         <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
-            <!-- Brand Logo -->
+            <!-- Brand er logo -->
             <a class="navbar-brand d-flex align-items-center" href="#">
                 <img src="images/saclifestyle-gw.svg" alt="S.A.C Logo"
                     class="border rounded-circle border-warning logo-img">
@@ -49,7 +49,7 @@
         </div>
     </header>
 
-    <!-- Navigation Bar gula-->
+    <!-- Navigation bar jeta ache-->
     <nav class="navbar navbar-expand-lg navbar-dark sticky-top dark-sticky-nav py-2 shadow-sm">
         <div class="container">
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
@@ -116,10 +116,66 @@
 
                 <!-- colorful brand pill buttons -->
                 <div class="d-flex flex-wrap gap-2 mt-3 mt-lg-0">
-                    <a href="#products" class="btn btn-pill pill-grey">POZO BEAUTY</a>
-                    <a href="#products" class="btn btn-pill pill-yellow">COZMI LAB</a>
-                    <a href="#products" class="btn btn-pill pill-blue">BROW ARCHER</a>
-                    <a href="#products" class="btn btn-pill pill-pink">SHOP</a>
+
+                    <!-- POZO BEAUTY Dropdown -->
+                    <div class="dropdown">
+                        <button class="btn btn-pill pill-grey dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            POZO BEAUTY
+                        </button>
+                        <ul class="dropdown-menu shadow border-0 rounded-3">
+                            <li><a class="dropdown-item" href="#products">Pozo Lip Glaze</a></li>
+                            <li><a class="dropdown-item" href="#products">Velvet Matte Lipstick</a></li>
+                            <li><a class="dropdown-item" href="#products">Liquid Blush</a></li>
+                            <li><a class="dropdown-item" href="#products">Setting Spray</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COZMI LAB Dropdown -->
+                    <div class="dropdown">
+                        <button class="btn btn-pill pill-yellow dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            COZMI LAB
+                        </button>
+                        <ul class="dropdown-menu shadow border-0 rounded-3">
+                            <li><a class="dropdown-item" href="#products">Niacinamide Serum</a></li>
+                            <li><a class="dropdown-item" href="#products">Hyaluronic Acid</a></li>
+                            <li><a class="dropdown-item" href="#products">Soothing Gel</a></li>
+                            <li><a class="dropdown-item" href="#products">UV Defense Sunscreen</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- BROW ARCHER Dropdown -->
+                    <div class="dropdown">
+                        <button class="btn btn-pill pill-blue dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            BROW ARCHER
+                        </button>
+                        <ul class="dropdown-menu shadow border-0 rounded-3">
+                            <li><a class="dropdown-item" href="#products">Micro Brow Pencil</a></li>
+                            <li><a class="dropdown-item" href="#products">Brow Styling Wax</a></li>
+                            <li><a class="dropdown-item" href="#products">Tinted Brow Gel</a></li>
+                            <li><a class="dropdown-item" href="#products">Precision Tweezers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- SHOP Dropdown -->
+                    <div class="dropdown">
+                        <button class="btn btn-pill pill-pink dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            SHOP
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0 rounded-3">
+                            <li><a class="dropdown-item" href="#products">New Arrivals</a></li>
+                            <li><a class="dropdown-item" href="#products">Best Sellers</a></li>
+                            <li><a class="dropdown-item" href="#products">Combo Offers</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item fw-bold text-danger" href="#products">Flash Sale</a></li>
+                        </ul>
+                    </div>
+
                 </div>
             </div>
         </div>
@@ -348,7 +404,7 @@
 
     <section id="contact">
         <div class="container p-5"
-            style="background-image: linear-gradient(to right, rgb(242, 212, 236) , rgb(247, 211, 239))">
+            style="background-image: linear-gradient(to right, rgb(190, 247, 244) , rgb(247, 211, 239))">
 
             <div class="row mt-3 ">
                 <div class="col-md-3 border border-danger border-3 rounded p-5">
@@ -439,14 +495,11 @@
 
 
     <div class="container">
-
         <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
-            <div class="col mb-3"> <a href="/"
-                    class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none"
-                    aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true">
-                        <use xlink:href="#bootstrap"></use>
-                    </svg> </a>
-                <p class="text-body-secondary">© 2026</p>
+            <div class="col mb-3">
+                <p class="text-body-secondary">
+                    <img src="images/saclifestyle-jg.svg" alt="S.A.C Logo">
+                </p>
             </div>
             <div class="col mb-3"></div>
             <div class="col mb-3">
@@ -482,12 +535,13 @@
                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Terms &
                             Conditions</a></li>
                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About Us</a></li>
-                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Terms &
+                            Conditions</a></li>
                 </ul>
             </div>
         </footer>
-
     </div>
+
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
