@@ -75,7 +75,7 @@
 }
 
 .pill-grey {
-    background-color: #e64a2f;
+    background-color:gray;
     color: #ffffff;
 }
 
@@ -92,10 +92,6 @@
 .pill-pink {
     background-color: #d63384;
     color: #ffffff;
-}
-.hero-banner-img {
-    max-height: 480px;
-    object-fit: cover;
 }
 
 .product-section {
@@ -185,17 +181,10 @@
     color: #d63384;
 }
 
-.btn-submit {
-    background-color: #d63384;
-    color: #ffffff;
-    font-weight: 600;
-    border: none;
-    border-radius: 6px;
-    transition: background-color 0.3s ease;
-}
+
 
 .btn-submit:hover {
-    background-color: #b02a6b;
+    background-color: #9e255f;
     color: #ffffff;
 }
 .store-map {
@@ -205,17 +194,5 @@
     border-radius: 12px;
 }
 
-.footer-section {
-    background-color: #f3f09d;
-}
 
-.footer-link {
-    color: #6c757d;
-    font-size: 0.9rem;
-    
-}
 
-.footer-link:hover {
-    color: #d63384;
-    padding-left: 4px;
-}
