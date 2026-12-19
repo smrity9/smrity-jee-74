@@ -170,34 +170,7 @@
     box-shadow: none;
     border-color: rgba(214, 51, 132, 0.25);
 }
-.contact-section {
-    background-image: linear-gradient(to right, rgb(242, 212, 236), rgb(247, 211, 239));
-}
 
-.contact-box {
-    border: 2px solid #d63384;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-}
-
-.brand-heading {
-    color: #1c1f23;
-    font-size: 1.8rem;
-}
-
-.contact-icon {
-    color: #d63384;
-    font-size: 1.1rem;
-}
-
-.contact-link {
-    color: #212529;
-    font-weight: 500;
-    transition: color 0.3s ease;
-}
-
-.contact-link:hover {
-    color: #d63384;
-}
 .btn-submit {
     background-color: #d63384;
     color: #ffffff;
