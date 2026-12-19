@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+#sidebar{
+    background-color: rgb(240, 100, 230);
+    width: 10%;
+    height: 100vh;
+    float: left;
+    
+}
+#content{
+    width: 90%;
+    height: 100vh;
+    background-color: rgb(189, 233, 218);
+    float: right;
+}
+iframe{
+    width: 100%;
+    height: 100vh;
+}
+ul li a{
+    text-decoration: none;
+    color: antiquewhite;
+
+}
+ul li{
+    list-style: none;
+    padding: 10px;
+    margin: 20px 10px;
+}
