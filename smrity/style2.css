@@ -18,12 +18,12 @@ iframe{
     height: 100vh;
     width: 100%;
 }
-ul li{
+#sidebar ul li{
     list-style: none;
     padding: 10px;
     margin: 20px 10px;
 }
-ul li a{
+#sidebar ul li a{
     text-decoration: none;
     color: black;
 }
