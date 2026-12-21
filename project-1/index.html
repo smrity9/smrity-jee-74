@@ -9,7 +9,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
-    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 
@@ -274,7 +274,7 @@
                         <div class="card-body d-flex flex-column justify-content-between">
                             <div>
                                 <p class="product-price mb-1">৳ 650</p>
-                                <h5 class="card-title product-title">Castor Oil for Hair Growth & Repair</h5>
+                                <h5 class="card-title product-title">POZO Beauty Lipstick</h5>
                             </div>
                             <a href="#" class="btn btn-cart mt-3 w-100">Add to Cart</a>
                         </div>
@@ -487,8 +487,9 @@
 
     <section id="contact">
         <div class="container p-5"
-            style="background-image: linear-gradient(to right, rgb(216, 240, 239) , rgb(145, 230, 245))">
+            style="background-image: linear-gradient(to right, rgb(227, 243, 242), rgb(134, 192, 202))">
 
+<<<<<<< HEAD
             <div class="row mt-3 ">
                 <div class="col-md-3 border border-primary border-3 rounded p-5">
 
@@ -513,69 +514,102 @@
                         <a href="https://www.tiktok.com/@s.a_corporation" target="_blank" rel="noopener noreferrer"
                             class="text-primary fs-4" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
                     </div>
+=======
+            <div class="row mt-3">
+                <div class="col-md-3 border border-primary border-3 rounded p-5">
+
+                    <h2>S.A.C Lifestyle</h2>
+
+                    <p><i class="fa-solid fa-phone text-primary"></i>
+                        <a href="tel:09609006226" class="text-decoration-none">09609-006226</a>
+                    </p>
+                    <p><i class="fa-solid fa-envelope text-primary"></i>
+                        <a href="mailto:ccsl_tc@yahoo.com" class="text-decoration-none">ccsl_tc@yahoo.com</a>
+                    </p>
+                    <p><i class="fa-solid fa-globe text-primary"></i>
+                        <a href="https://saclifestyle.com/shop/" target="_blank" rel="noopener noreferrer"
+                            class="text-decoration-none">saclifestyle.com</a>
+                    </p>
+>>>>>>> 3ce2fe1f3f9b6e02c3674df64de53c3d42048af5
 
                 </div>
+
                 <div class="col-md-1"></div>
 
+<<<<<<< HEAD
                 <div class="col-md-8 border border-primary border-3 rounded">
                     <h2 class="text-center fw-800">Create Account</h2>
+=======
+                <div class="col-md-8 p-4 border border-primary border-3 rounded">
+                    <h2 class="text-center fw-bold">Create Account</h2>
+>>>>>>> 3ce2fe1f3f9b6e02c3674df64de53c3d42048af5
                     <hr>
 
                     <form class="my-3" onsubmit="event.preventDefault();">
                         <div class="mb-3">
-                            <label for="exampleInputEmail1" class="form-label">Full Name</label>
-                            <input type="text" class="form-control" id="exampleInputEmail1"
-                                aria-describedby="emailHelp">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName">
+                        </div>
 
-                        </div>
                         <div class="mb-3">
-                            <label for="exampleInputEmail1" class="form-label">Email address</label>
-                            <input type="email" class="form-control" id="exampleInputEmail1"
-                                aria-describedby="emailHelp">
+                            <label for="email" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="email">
+                        </div>
 
-                        </div>
                         <div class="mb-3">
-                            <label for="exampleInputPassword1" class="form-label">Cell No</label>
-                            <input type="text" class="form-control" id="exampleInputPassword1">
+                            <label for="cellNo" class="form-label">Cell No</label>
+                            <input type="tel" class="form-control" id="cellNo">
                         </div>
+
                         <div class="mb-3">
-                            <label for="exampleInputPassword1" class="form-label">Gender</label> <br>
-                            <input type="radio" class="form-check-input" name="gender"> <span>Male</span>
-                            <input type="radio" class="form-check-input" name="gender"> <span>Female</span>
-                            <input type="radio" class="form-check-input" name="gender"> <span>Others</span>
+                            <label class="form-label d-block">Gender</label>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="gender" id="genderMale">
+                                <label class="form-check-label" for="genderMale">Male</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="gender" id="genderFemale">
+                                <label class="form-check-label" for="genderFemale">Female</label>
+                            </div>
+                            <div class="form-check form-check-inline">
+                                <input class="form-check-input" type="radio" name="gender" id="genderOthers">
+                                <label class="form-check-label" for="genderOthers">Others</label>
+                            </div>
                         </div>
+
                         <div class="mb-3">
-                            <label for="exampleInputPassword1" class="form-label">Priority</label>
-                            <select class="form-select" aria-label="Default select example">
+                            <label for="priority" class="form-label">Priority</label>
+                            <select class="form-select" id="priority">
                                 <option selected>Open this select menu</option>
                                 <option value="1">Normal</option>
                                 <option value="2">High</option>
                                 <option value="3">Extreme</option>
                             </select>
                         </div>
-                        <label class="form-label">Hobby</label> <br>
-                        <div class="mb-3 form-check">
-                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                            <label class="form-check-label" for="exampleCheck1">Shopping</label> <br>
-                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                            <label class="form-check-label" for="exampleCheck1">Travel</label> <br>
-                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-                            <label class="form-check-label" for="exampleCheck1">Reading</label>
+
+                        <div class="mb-3">
+                            <label class="form-label d-block">Hobby</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="hobbyShopping">
+                                <label class="form-check-label" for="hobbyShopping">Shopping</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="hobbyTravel">
+                                <label class="form-check-label" for="hobbyTravel">Travel</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="hobbyReading">
+                                <label class="form-check-label" for="hobbyReading">Reading</label>
+                            </div>
                         </div>
 
-
-                        <button type="submit" class="btn btn-primary" id="liveToastBtn">Submit</button>
+                        <button type="submit" class="btn btn-primary">Submit</button>
                     </form>
-
                 </div>
-
             </div>
-            <hr>
 
         </div>
     </section>
-
-
 
     <section id="location">
         <div class="container py-5">
@@ -592,9 +626,10 @@
         <footer class="footer-section py-5 border-top">
             <div class="container">
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-5">
-                    <div class="col mb-3">
+                    <div class="col mb-3 d-none d-md-block">
                         <p>
-                            <img src="images/saclifestyle-jg.svg" alt="S.A.C Logo">
+                            <img src="images/saclifestyle-jg.svg" alt="S.A.C Logo"
+                                style="position:relative; left:30px;">
                         </p>
                     </div>
                     <div class="col mb-3"></div>
