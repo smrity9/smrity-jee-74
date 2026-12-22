@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <script>
+        let numbers = [50,20,3,2,80,1];
+
+        for (let i = 0; i < numbers.length - 1; i++){
+            //document.write("mother step" + (i + 1)+ "<br>");
+
+            for (let j = 0; j < numbers.length -1 - i; j++){
+               // document.write("child step" + (j + 1)+ "<br>");
+                
+                if (numbers[j] > numbers[j + 1]){
+
+                    let temp = numbers[j];
+                    numbers[j] = numbers[j + 1];
+                    numbers[j+1] = temp;               
+             }
+            }
+        }
+        document.write(numbers);
+     </script>
+</body>
+</html>
